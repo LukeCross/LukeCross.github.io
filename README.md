@@ -1,14 +1,15 @@
 # Luke Cross | Personal Website
 
-The source for [lukey.dev](https://lukey.dev), the personal site of Luke Cross, Engineering Manager. It is a single-page portfolio built with plain HTML, CSS and a small amount of vanilla JavaScript. There is no build step, framework or dependency to install, and it is hosted on GitHub Pages.
+The source for [lukey.dev](https://lukey.dev), the personal site of Luke Cross, Lead Full-Stack Engineer. It is a single-page portfolio built with plain HTML, CSS and a small amount of vanilla JavaScript. There is no build step, framework or dependency to install, and it is hosted on GitHub Pages.
 
 ## Features
 
 ### Content
-- **Hero introduction** with name, role, tagline and a short list of focus areas (leading teams, growing engineers, shipping software).
+- **Hero introduction** with name, role, tagline and a short list of focus areas (full-stack engineering, shipping to production, technical leadership).
 - **Contact and CV links**: a LinkedIn button and a downloadable PDF CV. Both have a playful hover label.
 - **"Currently" strip** summarising what I'm up to at the moment.
-- **Games shelf** showcasing side projects, currently [Blorbit](https://blorbit.io), plus a placeholder card for what's next.
+- **Toolbox** of technologies I work with, shown as small pills.
+- **Side projects line**: a low-key mention of the games I make, currently [Blorbit](https://blorbit.io).
 
 ### Interactivity
 - **Time-aware greeting** that changes with the time of day (morning, afternoon, evening, late night) and doubles as a speech bubble.
@@ -51,7 +52,7 @@ The source for [lukey.dev](https://lukey.dev), the personal site of Luke Cross, 
 ├── files/            # Downloadable CV (PDF)
 └── images/
     ├── og-image.png  # Social share card
-    └── games/        # Artwork for the games shelf
+    └── games/        # Icons for side-project games
 ```
 
 ## Running locally
@@ -67,7 +68,8 @@ python3 -m http.server 8000
 
 - **Colours and themes**: edit the CSS custom properties at the top of `style.css`. The light palette is in `:root` and the dark one is under `[data-theme="dark"]`.
 - **Greeting and avatar messages**: edit `greetingForNow()` and the `lines` array in `script.js`.
-- **Games**: add a list item to `.game-list` in `index.html` and drop its icon into `images/games/`.
+- **Toolbox**: edit the `.stack` list in `index.html`.
+- **Side projects**: edit the `.side` paragraph in `index.html` and drop any icon into `images/games/`.
 - **CV**: replace `files/luke-cross-cv.pdf`.
 
 ## Deployment

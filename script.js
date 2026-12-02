@@ -46,10 +46,10 @@
 
 	/* Click the avatar */
 	var lines = [
-		"Hi! Yes, I'm a manager, but I still read the code.",
-		'1:1s are my favourite meeting. Honest.',
+		"Hi! Yes, I still write the code. Lots of it.",
+		'My favourite PR is the one that deletes code.',
 		'Have you tried turning it off and on again?',
-		"Ask me about the games I'm making!",
+		"Ship small, ship often.",
 		"I'd love to hear from you on LinkedIn."
 	];
 	var lineIndex = 0;
